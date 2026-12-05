@@ -100,6 +100,16 @@ document.querySelectorAll('.topic').forEach((b) => {
 async function submitForm(e) {
   e.preventDefault();
   const f = e.target;
+
+  // Stamp the visitor's local date/time and fold the chosen topic into the subject
+  const dateInput = f.querySelector('input[name="date"]');
+  if (dateInput) dateInput.value = new Date().toString();
+  const topicInput = f.querySelector('#topic-input');
+  const subjectInput = f.querySelector('input[name="_subject"]');
+  if (subjectInput) {
+    subjectInput.value = 'New enquiry' + (topicInput && topicInput.value ? ' — ' + topicInput.value : '') + ' from shivmpndy.com';
+  }
+
   const status = document.getElementById('form-status');
   const btn = f.querySelector('button[type="submit"]');
   const originalBtnText = btn.textContent;

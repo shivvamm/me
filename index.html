@@ -189,6 +189,7 @@
   :focus-visible{ outline:3px solid var(--violet); outline-offset:2px; }
 </style>
 <link rel="stylesheet" href="assets/tailwind.css" />
+<script defer src="https://cloud.umami.is/script.js" data-website-id="REPLACE_WITH_UMAMI_WEBSITE_ID"></script>
 </head>
 <body class="noise">
 <a href="#top" class="skip-link">Skip to content</a>
@@ -758,8 +759,13 @@
             <button type="button" data-val="Voice" class="topic chip cursor-pointer">Voice AI</button>
             <button type="button" data-val="Other" class="topic chip cursor-pointer">Other</button>
           </div>
-          <input type="hidden" name="topic" id="topic-input" value="" />
+          <input type="hidden" name="topic" id="topic-input" value="Other" />
         </div>
+        <!-- Formspree metadata -->
+        <input type="hidden" name="_subject" value="New enquiry from shivmpndy.com" />
+        <input type="hidden" name="date" id="date-input" value="" />
+        <!-- Honeypot: hidden from users; bots fill it and get rejected -->
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" />
         <div>
           <label for="m" class="font-mono text-xs uppercase block mb-1">Message *</label>
           <textarea id="m" name="message" required rows="4" class="w-full ink-line bg-[var(--bg)] px-4 py-3 font-mono focus:outline-none focus:bg-[var(--lime)] resize-none" placeholder="What are we building?"></textarea>
