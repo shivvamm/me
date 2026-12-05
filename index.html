@@ -9,6 +9,7 @@
 <meta name="author" content="Shivam Pandey" />
 <meta name="theme-color" content="#F4F1E8" />
 <meta name="color-scheme" content="light" />
+<link rel="canonical" href="https://shivmpndy.com/" />
 
 <!-- Favicons -->
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -18,9 +19,10 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Shivam Pandey" />
+<meta property="og:url" content="https://shivmpndy.com/" />
 <meta property="og:title" content="Shivam Pandey — AI Engineer" />
 <meta property="og:description" content="AI Engineer building LLM-powered agentic systems, RAG pipelines, and voice-first interfaces in production." />
-<meta property="og:image" content="og-image.png" />
+<meta property="og:image" content="https://shivmpndy.com/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Shivam Pandey — AI Engineer · Agents · RAG · Voice" />
@@ -30,8 +32,27 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Shivam Pandey — AI Engineer" />
 <meta name="twitter:description" content="Agents · RAG · Voice AI · in production." />
-<meta name="twitter:image" content="og-image.png" />
+<meta name="twitter:image" content="https://shivmpndy.com/og-image.png" />
 <meta name="twitter:image:alt" content="Shivam Pandey — AI Engineer · Agents · RAG · Voice" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Shivam Pandey",
+  "url": "https://shivmpndy.com/",
+  "image": "https://shivmpndy.com/og-image.png",
+  "jobTitle": "AI Engineer",
+  "description": "AI Engineer building LLM-powered agentic systems, RAG pipelines, and voice-first interfaces in production.",
+  "knowsAbout": ["AI Engineering", "LLM Agents", "Retrieval-Augmented Generation", "Voice AI", "RAG Pipelines"],
+  "sameAs": [
+    "https://github.com/shivvamm",
+    "https://linkedin.com/in/shivvamm",
+    "https://twitter.com/Shivv71",
+    "https://huggingface.co/shivvamm"
+  ]
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -156,10 +177,21 @@
     *, *::before, *::after{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
     .marquee, .spin{ animation: none !important; }
   }
+  /* Accessibility */
+  .skip-link{
+    position:absolute; left:1rem; top:-3.5rem; z-index:100;
+    background:var(--ink); color:#fff; font-family:'JetBrains Mono', monospace;
+    font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em;
+    padding:.6rem 1rem; border:3px solid var(--ink); box-shadow:4px 4px 0 var(--pink);
+    transition:top .15s;
+  }
+  .skip-link:focus{ top:1rem; }
+  :focus-visible{ outline:3px solid var(--violet); outline-offset:2px; }
 </style>
 <link rel="stylesheet" href="assets/tailwind.css" />
 </head>
 <body class="noise">
+<a href="#top" class="skip-link">Skip to content</a>
 
 <div id="progress"></div>
 <div id="blob"></div>
@@ -169,7 +201,7 @@
 
 <!-- ======================= NAV ======================= -->
 <header class="fixed top-4 left-4 right-4 z-50">
-  <nav class="brut flex items-center justify-between gap-2 px-3 md:px-5 py-3 bg-white">
+  <nav aria-label="Primary" class="brut flex items-center justify-between gap-2 px-3 md:px-5 py-3 bg-white">
     <a href="#top" class="font-display text-sm md:text-xl tracking-tighter flex items-center gap-2 shrink-0">
       <span class="inline-block w-3 h-3 bg-[var(--pink)] border-2 border-black"></span>
       <span class="hidden sm:inline">SHIVAM<span class="text-[var(--pink)]">·</span>PANDEY</span>
@@ -195,7 +227,7 @@
       <div class="md:col-span-8">
         <div class="flex flex-wrap items-center gap-3 mb-6">
           <span class="sec-label">AI Engineer · Noida, India</span>
-          <span class="font-mono text-xs uppercase opacity-70">EST. 2024</span>
+          <span class="font-mono text-xs uppercase opacity-80">EST. 2024</span>
         </div>
 
         <h1 class="font-display leading-[0.85] text-[14vw] md:text-[9.5vw] uppercase">
@@ -213,39 +245,39 @@
           built to run in production — not just demos.
         </p>
 
-        <div class="mt-8 flex flex-wrap gap-3">
+        <div class="mt-8 flex flex-wrap items-center gap-3">
           <a href="#work" class="brut brut-press px-6 py-4 bg-[var(--ink)] text-white font-display uppercase cursor-pointer inline-flex items-center gap-2">See the work
             <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
           </a>
           <a href="#contact" class="brut brut-press px-6 py-4 bg-[var(--cyan)] font-display uppercase cursor-pointer inline-flex items-center gap-2">Hire me
             <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <a href="https://github.com/shivvamm" target="_blank" rel="noopener" class="brut brut-press px-6 py-4 bg-white font-display uppercase cursor-pointer inline-flex items-center gap-2">
-            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.72-4.03-1.6-4.03-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.08-.74.09-.73.09-.73 1.2.08 1.83 1.23 1.83 1.23 1.07 1.82 2.8 1.3 3.48 1 .11-.77.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.3c0 .31.2.69.84.57A12 12 0 0 0 12 .3"/></svg>
-            GitHub
-          </a>
-          <a href="https://linkedin.com/in/shivvamm" target="_blank" rel="noopener" class="brut brut-press px-6 py-4 bg-[#0077B5] text-white font-display uppercase cursor-pointer inline-flex items-center gap-2">
-            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true">
-              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.32V9h3.41v1.56h.05c.48-.9 1.63-1.86 3.36-1.86 3.59 0 4.26 2.37 4.26 5.45v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
-            </svg>
-            LinkedIn
-          </a>
-          <a href="https://twitter.com/Shivv71" target="_blank" rel="noopener" class="brut brut-press px-6 py-4 bg-[var(--pink)] text-white font-display uppercase cursor-pointer inline-flex items-center gap-2">
-            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor" aria-hidden="true">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-            </svg>
-            Twitter
-          </a>
-          <a href="ShivamPandey_.pdf" target="_blank" rel="noopener" class="brut brut-press px-6 py-4 bg-[var(--lime)] font-display uppercase cursor-pointer inline-flex items-center gap-2">
-            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <a href="Shivam_Pandey_Resume.pdf" target="_blank" rel="noopener" class="brut brut-press px-6 py-4 bg-[var(--lime)] font-display uppercase cursor-pointer inline-flex items-center gap-2">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
             Resume
           </a>
-          <a href="https://huggingface.co/shivvamm" target="_blank" rel="noopener" class="brut brut-press px-6 py-4 bg-[#FFD21E] font-display uppercase cursor-pointer inline-flex items-center gap-2">
-            <svg viewBox="0 0 32 32" class="w-5 h-5" aria-hidden="true">
+        </div>
+
+        <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs uppercase">
+          <span class="opacity-80 tracking-widest">Find me</span>
+          <a href="https://github.com/shivvamm" target="_blank" rel="noopener" class="u-link font-bold inline-flex items-center gap-1.5">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.72-4.03-1.6-4.03-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.08-.74.09-.73.09-.73 1.2.08 1.83 1.23 1.83 1.23 1.07 1.82 2.8 1.3 3.48 1 .11-.77.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.3c0 .31.2.69.84.57A12 12 0 0 0 12 .3"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/shivvamm" target="_blank" rel="noopener" class="u-link font-bold inline-flex items-center gap-1.5">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.32V9h3.41v1.56h.05c.48-.9 1.63-1.86 3.36-1.86 3.59 0 4.26 2.37 4.26 5.45v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </a>
+          <a href="https://twitter.com/Shivv71" target="_blank" rel="noopener" class="u-link font-bold inline-flex items-center gap-1.5">
+            <svg viewBox="0 0 24 24" class="w-4 h-4" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            Twitter
+          </a>
+          <a href="https://huggingface.co/shivvamm" target="_blank" rel="noopener" class="u-link font-bold inline-flex items-center gap-1.5">
+            <svg viewBox="0 0 32 32" class="w-4 h-4" aria-hidden="true">
               <circle cx="16" cy="16" r="13" fill="#FFD21E" stroke="#0A0A0A" stroke-width="2"/>
               <circle cx="11" cy="14" r="2" fill="#0A0A0A"/>
               <circle cx="21" cy="14" r="2" fill="#0A0A0A"/>
@@ -264,36 +296,36 @@
           <div class="flex items-center justify-between mb-4 pb-3 border-b-2 border-black">
             <div class="flex items-center gap-2">
               <span class="live-dot"></span>
-              <span class="font-mono text-[10px] uppercase font-bold">Status · Live</span>
+              <span class="font-mono text-[11px] uppercase font-bold">Status · Live</span>
             </div>
-            <span class="font-mono text-[10px] opacity-60">v2026</span>
+            <span class="font-mono text-[11px] opacity-75">v2026</span>
           </div>
 
           <dl class="space-y-3 font-mono text-sm">
             <div class="flex justify-between items-baseline">
-              <dt class="opacity-70 uppercase text-[11px]">Role</dt>
+              <dt class="opacity-80 uppercase text-[11px]">Role</dt>
               <dd class="font-bold">AI Engineer</dd>
             </div>
             <div class="flex justify-between items-baseline">
-              <dt class="opacity-70 uppercase text-[11px]">Company</dt>
+              <dt class="opacity-80 uppercase text-[11px]">Company</dt>
               <dd class="font-bold">Jellyfish Tech.</dd>
             </div>
             <div class="flex justify-between items-baseline">
-              <dt class="opacity-70 uppercase text-[11px]">Focus</dt>
+              <dt class="opacity-80 uppercase text-[11px]">Focus</dt>
               <dd class="font-bold">Agents · RAG · Voice</dd>
             </div>
             <div class="flex justify-between items-baseline">
-              <dt class="opacity-70 uppercase text-[11px]">Open to</dt>
+              <dt class="opacity-80 uppercase text-[11px]">Open to</dt>
               <dd class="font-bold text-[var(--pink)]">New projects ✱</dd>
             </div>
           </dl>
 
           <div class="mt-4 pt-3 border-t-2 border-black">
-            <div class="font-mono text-[10px] uppercase opacity-70 mb-1">Currently building</div>
+            <div class="font-mono text-[11px] uppercase opacity-80 mb-1">Currently building</div>
             <div class="font-display text-sm uppercase leading-tight">Multimodal voice-sales agent (9k+ indexed)</div>
           </div>
 
-          <a href="ShivamPandey_.pdf" target="_blank" rel="noopener" class="mt-4 brut-sm brut-press bg-[var(--ink)] text-white w-full py-3 px-4 font-display uppercase text-sm cursor-pointer inline-flex items-center justify-center gap-2">
+          <a href="Shivam_Pandey_Resume.pdf" target="_blank" rel="noopener" class="mt-4 brut-sm brut-press bg-[var(--ink)] text-white w-full py-3 px-4 font-display uppercase text-sm cursor-pointer inline-flex items-center justify-center gap-2">
             <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
@@ -307,11 +339,11 @@
         <div class="grid grid-cols-2 gap-3">
           <div class="brut-sm bg-[var(--lime)] p-3">
             <div class="font-display text-3xl leading-none count" data-to="91">0</div>
-            <div class="font-mono text-[10px] uppercase mt-1">Precision % · agents</div>
+            <div class="font-mono text-[11px] uppercase mt-1">Precision % · agents</div>
           </div>
           <div class="brut-sm bg-[var(--pink)] text-white p-3">
             <div class="font-display text-3xl leading-none count" data-to="9000" data-suffix="+">0</div>
-            <div class="font-mono text-[10px] uppercase mt-1">Chunks · indexed</div>
+            <div class="font-mono text-[11px] uppercase mt-1">Chunks · indexed</div>
           </div>
         </div>
       </aside>
@@ -319,9 +351,9 @@
 
     <!-- Scroll hint -->
     <div class="mt-16 flex items-center gap-4">
-      <div class="scroll-hint opacity-70"><span class="bar"></span>Scroll</div>
+      <div class="scroll-hint opacity-80"><span class="bar"></span>Scroll</div>
       <div class="h-[2px] flex-1 bg-black/20"></div>
-      <div class="font-mono text-[10px] uppercase opacity-60 tracking-widest">01 / Work · 02 / Stack · 03 / About · 04 / Contact</div>
+      <div class="font-mono text-[11px] uppercase opacity-75 tracking-widest">01 / Work · 02 / Stack · 03 / About · 04 / Contact</div>
     </div>
   </div>
 </section>
@@ -331,19 +363,19 @@
   <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-0 brut bg-white overflow-hidden">
     <div class="p-5 md:p-6 border-b-[3px] md:border-b-0 md:border-r-[3px] border-black">
       <div class="font-display text-4xl md:text-6xl leading-none count" data-to="2" data-suffix="Y">0</div>
-      <div class="font-mono text-[11px] uppercase opacity-70 mt-2">Shipping agentic AI</div>
+      <div class="font-mono text-[11px] uppercase opacity-80 mt-2">Shipping agentic AI</div>
     </div>
     <div class="p-5 md:p-6 border-b-[3px] md:border-b-0 md:border-r-[3px] border-black bg-[var(--bg)]">
       <div class="font-display text-4xl md:text-6xl leading-none count" data-to="7" data-suffix="+">0</div>
-      <div class="font-mono text-[11px] uppercase opacity-70 mt-2">Production systems</div>
+      <div class="font-mono text-[11px] uppercase opacity-80 mt-2">Production systems</div>
     </div>
     <div class="p-5 md:p-6 md:border-r-[3px] border-black">
       <div class="font-display text-3xl md:text-6xl leading-none whitespace-nowrap"><span class="count" data-to="4">0</span><span class="text-[var(--pink)]">×</span>H100</div>
-      <div class="font-mono text-[11px] uppercase opacity-70 mt-2">GPUs · Mistral-7B DDP</div>
+      <div class="font-mono text-[11px] uppercase opacity-80 mt-2">GPUs · Mistral-7B DDP</div>
     </div>
     <div class="p-5 md:p-6 bg-[var(--ink)] text-white">
       <div class="font-display text-4xl md:text-6xl leading-none count" data-to="13" data-suffix="s">0</div>
-      <div class="font-mono text-[11px] uppercase opacity-70 mt-2 text-[var(--lime)]">P99 first-token latency</div>
+      <div class="font-mono text-[11px] uppercase opacity-80 mt-2 text-[var(--lime)]">P99 email first-response latency</div>
     </div>
   </div>
 </section>
@@ -392,14 +424,14 @@
       <a href="projects/1n20.html" class="project-card md:col-span-7 brut bg-white p-6 md:p-8 relative overflow-hidden cursor-pointer block no-underline text-inherit" style="background:#FFF6F0;">
         <div class="flex items-start justify-between mb-4">
           <div>
-            <div class="font-mono text-xs uppercase opacity-70">01 / Voice AI · Sales Agent</div>
+            <div class="font-mono text-xs uppercase opacity-80">01 / Voice AI · Sales Agent</div>
             <h3 class="font-display text-3xl md:text-4xl uppercase mt-1">1N20 Home Services</h3>
           </div>
           <span class="sticker" style="background:var(--cyan);">LIVE</span>
         </div>
         <!-- Mini preview mock -->
         <div class="ink-line bg-[var(--ink)] text-[var(--lime)] font-mono text-xs p-4 mb-4 h-40 overflow-hidden relative">
-          <div class="opacity-60">$ voice-agent --session=8a2f --mode=sales</div>
+          <div class="opacity-75">$ voice-agent --session=8a2f --mode=sales</div>
           <div>◉ STT stream open · GPT-4o-mini</div>
           <div>▸ customer: "need 12ft patio door, white"</div>
           <div class="text-[var(--pink)]">▸ agent.handoff → sales_guide</div>
@@ -427,12 +459,12 @@
 
       <!-- P2 : Levett -->
       <a href="projects/levett.html" class="project-card md:col-span-5 brut bg-white p-6 md:p-8 relative cursor-pointer block no-underline text-inherit" style="background:#EAF5FF;">
-        <div class="font-mono text-xs uppercase opacity-70">02 / RAG · Enterprise</div>
+        <div class="font-mono text-xs uppercase opacity-80">02 / RAG · Enterprise</div>
         <h3 class="font-display text-3xl md:text-4xl uppercase mt-1">Levett Consultancy</h3>
         <div class="my-4 grid grid-cols-3 gap-2">
-          <div class="ink-line p-2 bg-white"><div class="font-display text-3xl">94%</div><div class="font-mono text-[10px] uppercase">escalation precision</div></div>
-          <div class="ink-line p-2 bg-white"><div class="font-display text-3xl">92%</div><div class="font-mono text-[10px] uppercase">intent accuracy</div></div>
-          <div class="ink-line p-2 bg-[var(--pink)] text-white"><div class="font-display text-3xl">13s</div><div class="font-mono text-[10px] uppercase">p99 first-token</div></div>
+          <div class="ink-line p-2 bg-white"><div class="font-display text-3xl">94%</div><div class="font-mono text-[11px] uppercase">escalation precision</div></div>
+          <div class="ink-line p-2 bg-white"><div class="font-display text-3xl">92%</div><div class="font-mono text-[11px] uppercase">intent accuracy</div></div>
+          <div class="ink-line p-2 bg-[var(--pink)] text-white"><div class="font-display text-3xl">13s</div><div class="font-mono text-[11px] uppercase">p99 first-response</div></div>
         </div>
         <p class="text-sm font-medium leading-snug mb-4">
           AI-powered IT-support automation for schools. Multi-source RAG across <strong>15 years</strong> of knowledge base + Google/MSFT docs. Guardrails-enforced auto-responses.
@@ -447,14 +479,14 @@
 
       <!-- P3 : Legal -->
       <a href="projects/legal-assistant.html" class="project-card md:col-span-4 brut bg-white p-6 md:p-8 relative cursor-pointer block no-underline text-inherit" style="background:#F6F1FF;">
-        <div class="font-mono text-xs uppercase opacity-70">03 / Fine-tune · LoRA</div>
+        <div class="font-mono text-xs uppercase opacity-80">03 / Fine-tune · LoRA</div>
         <h3 class="font-display text-2xl md:text-3xl uppercase mt-1">Legal Assistant <span class="text-[var(--violet)]">/ IPC</span></h3>
         <div class="my-4 brut-sm p-3 bg-white">
-          <div class="font-mono text-[10px] uppercase opacity-60">INPUT</div>
+          <div class="font-mono text-[11px] uppercase opacity-75">INPUT</div>
           <div class="font-mono text-xs">"What are IPC §420 penalties?"</div>
-          <div class="font-mono text-[10px] uppercase opacity-60 mt-2">AGENT → Retrieve → Cite</div>
+          <div class="font-mono text-[11px] uppercase opacity-75 mt-2">AGENT → Retrieve → Cite</div>
           <div class="font-display text-lg">§420 · ≤ 7 yrs + fine</div>
-          <div class="font-mono text-[10px]">↳ source: IPC_amend_2023.pdf §420</div>
+          <div class="font-mono text-[11px]">↳ source: IPC_amend_2023.pdf §420</div>
         </div>
         <p class="text-sm font-medium leading-snug mb-4">
           Gemma-2B fine-tuned with PEFT/LoRA. Multi-agent orchestration + citation-grounded retrieval. <strong>85%</strong> accuracy on complex queries.
@@ -490,9 +522,9 @@
         <div class="font-mono text-xs uppercase">05 / Multimodal · Voice</div>
         <h3 class="font-display text-2xl md:text-3xl uppercase mt-1">Auto Complaint System</h3>
         <div class="my-4 grid grid-cols-3 gap-1 text-center">
-          <div class="ink-line bg-white p-2"><div class="font-display text-xs">WHISPER</div><div class="font-mono text-[10px]">STT v3</div></div>
-          <div class="ink-line bg-[var(--ink)] text-white p-2"><div class="font-display text-xs">GPT-4</div><div class="font-mono text-[10px]">reason</div></div>
-          <div class="ink-line bg-white p-2"><div class="font-display text-xs">TWILIO</div><div class="font-mono text-[10px]">dispatch</div></div>
+          <div class="ink-line bg-white p-2"><div class="font-display text-xs">WHISPER</div><div class="font-mono text-[11px]">STT v3</div></div>
+          <div class="ink-line bg-[var(--ink)] text-white p-2"><div class="font-display text-xs">GPT-4</div><div class="font-mono text-[11px]">reason</div></div>
+          <div class="ink-line bg-white p-2"><div class="font-display text-xs">TWILIO</div><div class="font-mono text-[11px]">dispatch</div></div>
         </div>
         <p class="text-sm font-medium leading-snug">
           End-to-end autonomous complaint registration: speech → reasoning → action dispatch → ticket. Zero human-in-loop.
@@ -502,7 +534,7 @@
       <!-- P6 : Fine-tune -->
       <a href="projects/mistral-finetune.html" class="project-card md:col-span-7 brut bg-white p-6 md:p-8 relative cursor-pointer flex flex-col md:flex-row gap-6 no-underline text-inherit">
         <div class="flex-1">
-          <div class="font-mono text-xs uppercase opacity-70">06 / Performance · Fine-tuning</div>
+          <div class="font-mono text-xs uppercase opacity-80">06 / Performance · Fine-tuning</div>
           <h3 class="font-display text-2xl md:text-3xl uppercase mt-1">Mistral-7B DDP on 4× H100</h3>
           <p class="text-sm font-medium leading-snug mt-3">
             Fine-tuned Mistral-7B with Distributed Data Parallel across 4×H100 GPUs. Cut training cycle from <strong>6 days to 2</strong>, boosted domain accuracy for insurance vertical.
@@ -517,11 +549,11 @@
         <!-- Before/after bar viz -->
         <div class="md:w-52 flex flex-col justify-center gap-2">
           <div>
-            <div class="font-mono text-[10px] uppercase mb-1">Before · 6d</div>
+            <div class="font-mono text-[11px] uppercase mb-1">Before · 6d</div>
             <div class="ink-line h-6 bg-white"><div class="h-full bg-[var(--ink)]" style="width:100%"></div></div>
           </div>
           <div>
-            <div class="font-mono text-[10px] uppercase mb-1">After · 2d ⚡ 3×</div>
+            <div class="font-mono text-[11px] uppercase mb-1">After · 2d ⚡ 3×</div>
             <div class="ink-line h-6 bg-white"><div class="h-full bg-[var(--lime)]" style="width:33%"></div></div>
           </div>
         </div>
@@ -529,7 +561,7 @@
 
       <!-- P7 : Document Intelligence -->
       <a href="projects/document-intelligence.html" class="project-card md:col-span-5 brut bg-white p-6 md:p-8 relative cursor-pointer block no-underline text-inherit" style="background:#FFEEEE;">
-        <div class="font-mono text-xs uppercase opacity-70">07 / Neo4j · Knowledge Graph</div>
+        <div class="font-mono text-xs uppercase opacity-80">07 / Neo4j · Knowledge Graph</div>
         <h3 class="font-display text-2xl md:text-3xl uppercase mt-1">Document Intelligence</h3>
         <!-- Mini node viz -->
         <svg viewBox="0 0 280 120" class="w-full my-3" aria-hidden="true">
@@ -605,15 +637,15 @@
     <div class="mt-10 grid md:grid-cols-3 gap-4">
       <div class="brut-sm p-4 bg-[var(--bg)] text-[var(--ink)] flex items-center gap-3">
         <div class="w-10 h-10 star-shape bg-[var(--pink)]"></div>
-        <div><div class="font-display text-sm uppercase">Databricks ML Pro</div><div class="font-mono text-[10px] opacity-70">Nov 2025</div></div>
+        <div><div class="font-display text-sm uppercase">Databricks ML Pro</div><div class="font-mono text-[11px] opacity-80">Nov 2025</div></div>
       </div>
       <div class="brut-sm p-4 bg-[var(--bg)] text-[var(--ink)] flex items-center gap-3">
         <div class="w-10 h-10 star-shape bg-[var(--lime)]"></div>
-        <div><div class="font-display text-sm uppercase">Foundations of Agents</div><div class="font-mono text-[10px] opacity-70">Hugging Face · 2025</div></div>
+        <div><div class="font-display text-sm uppercase">Foundations of Agents</div><div class="font-mono text-[11px] opacity-80">Hugging Face · 2025</div></div>
       </div>
       <div class="brut-sm p-4 bg-[var(--bg)] text-[var(--ink)] flex items-center gap-3">
         <div class="w-10 h-10 star-shape bg-[var(--cyan)]"></div>
-        <div><div class="font-display text-sm uppercase">Google ML</div><div class="font-mono text-[10px] opacity-70">Coursera</div></div>
+        <div><div class="font-display text-sm uppercase">Google ML</div><div class="font-mono text-[11px] opacity-80">Coursera</div></div>
       </div>
     </div>
   </div>
@@ -628,7 +660,7 @@
         Builder's <br/><span class="marker">philosophy.</span>
       </h2>
       <!-- ASCII portrait block -->
-      <div class="brut bg-[var(--ink)] text-[var(--lime)] font-mono text-[10px] leading-[1.1] p-4 whitespace-pre">
+      <div class="brut bg-[var(--ink)] text-[var(--lime)] font-mono text-[11px] leading-[1.1] p-4 whitespace-pre">
 <pre>
     ┌─────────────────────┐
     │  ░▒▓█ SHIVAM █▓▒░   │
@@ -657,23 +689,23 @@
         <div class="brut bg-white p-4">
           <div class="font-display text-4xl text-[var(--pink)]">01</div>
           <div class="font-display text-sm uppercase mt-1">Ship-or-it-didn't-happen</div>
-          <div class="font-mono text-xs opacity-70 mt-1">Demos lie. Prod tells the truth.</div>
+          <div class="font-mono text-xs opacity-80 mt-1">Demos lie. Prod tells the truth.</div>
         </div>
         <div class="brut bg-white p-4">
           <div class="font-display text-4xl text-[var(--violet)]">02</div>
           <div class="font-display text-sm uppercase mt-1">Citations or bust</div>
-          <div class="font-mono text-xs opacity-70 mt-1">Every claim grounded. Every output traceable.</div>
+          <div class="font-mono text-xs opacity-80 mt-1">Every claim grounded. Every output traceable.</div>
         </div>
         <div class="brut bg-white p-4">
           <div class="font-display text-4xl text-[var(--cyan)]">03</div>
           <div class="font-display text-sm uppercase mt-1">Measure everything</div>
-          <div class="font-mono text-xs opacity-70 mt-1">If it's not on a dashboard, it's not real.</div>
+          <div class="font-mono text-xs opacity-80 mt-1">If it's not on a dashboard, it's not real.</div>
         </div>
       </div>
 
       <!-- Timeline -->
       <div class="brut bg-white p-5 md:p-6">
-        <div class="font-mono text-xs uppercase opacity-70 mb-3">Timeline</div>
+        <div class="font-mono text-xs uppercase opacity-80 mb-3">Timeline</div>
         <ol class="space-y-3">
           <li class="flex gap-4 items-start">
             <span class="font-mono text-xs pt-1 w-20 shrink-0">2024 – NOW</span>
@@ -746,7 +778,7 @@
             <path d="M3 7l9 6 9-6"/>
           </svg>
           <div>
-            <div class="font-mono text-xs uppercase opacity-70">Email</div>
+            <div class="font-mono text-xs uppercase opacity-80">Email</div>
             <div class="font-display text-lg break-all">shivam574488<br/>@gmail.com</div>
           </div>
         </a>
@@ -755,7 +787,7 @@
             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
           </svg>
           <div>
-            <div class="font-mono text-xs uppercase opacity-70">Twitter / X</div>
+            <div class="font-mono text-xs uppercase opacity-80">Twitter / X</div>
             <div class="font-display text-xl md:text-2xl">@Shivv71</div>
           </div>
         </a>
@@ -764,7 +796,7 @@
             <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.32V9h3.41v1.56h.05c.48-.9 1.63-1.86 3.36-1.86 3.59 0 4.26 2.37 4.26 5.45v6.3zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
           </svg>
           <div>
-            <div class="font-mono text-xs uppercase opacity-70">LinkedIn</div>
+            <div class="font-mono text-xs uppercase opacity-80">LinkedIn</div>
             <div class="font-display text-lg">/shivvamm</div>
           </div>
         </a>
@@ -773,7 +805,7 @@
             <path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.72-4.03-1.6-4.03-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.08-.74.09-.73.09-.73 1.2.08 1.83 1.23 1.83 1.23 1.07 1.82 2.8 1.3 3.48 1 .11-.77.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.81 5.63-5.49 5.92.43.37.81 1.1.81 2.22v3.3c0 .31.2.69.84.57A12 12 0 0 0 12 .3"/>
           </svg>
           <div>
-            <div class="font-mono text-xs uppercase opacity-70 text-[var(--lime)]">GitHub</div>
+            <div class="font-mono text-xs uppercase opacity-80 text-[var(--lime)]">GitHub</div>
             <div class="font-display text-lg">/shivvamm</div>
           </div>
         </a>
@@ -787,7 +819,7 @@
             <circle cx="25" cy="19" r="2" fill="#FF3EA5" stroke="#0A0A0A" stroke-width="1.5"/>
           </svg>
           <div>
-            <div class="font-mono text-xs uppercase opacity-70">Hugging Face</div>
+            <div class="font-mono text-xs uppercase opacity-80">Hugging Face</div>
             <div class="font-display text-lg">/shivvamm</div>
           </div>
         </a>
@@ -799,7 +831,7 @@
 <!-- ======================= FOOTER ======================= -->
 <footer class="relative py-10 px-4 md:px-8 bg-[var(--ink)] text-[var(--bg)]">
   <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
-    <div class="font-mono text-xs uppercase opacity-70">
+    <div class="font-mono text-xs uppercase opacity-80">
       © 2026 · Shivam Pandey · Built in Noida
     </div>
     <div class="flex items-center gap-3 font-mono text-xs uppercase">

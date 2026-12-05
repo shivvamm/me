@@ -30,3 +30,6 @@ dist-ssr
 
 # Trae preview/share artifacts
 .trae-html-share-packages/
+
+# Local screenshots / debug artifacts
+.screenshots/

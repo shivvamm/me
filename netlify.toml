@@ -9,7 +9,26 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
+# Long cache for build assets (CSS/JS). Not marked immutable so updates
+# propagate on redeploy, since these filenames are not content-hashed.
 [[headers]]
-  for = "/*.svg"
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Immutable for rarely-changing static media
+[[headers]]
+  for = "/favicon.svg"
   [headers.values]
     Cache-Control = "public, max-age=604800, immutable"
+
+[[headers]]
+  for = "/og-image.png"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, immutable"
+
+# Resume PDF
+[[headers]]
+  for = "/*.pdf"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

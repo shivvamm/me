@@ -77,3 +77,13 @@ html,body{ background:var(--bg); color:var(--ink); font-family:'Space Grotesk', 
   *, *::before, *::after{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; }
   .marquee, .spin{ animation: none !important; }
 }
+/* Accessibility */
+.skip-link{
+  position:absolute; left:1rem; top:-3.5rem; z-index:100;
+  background:var(--ink); color:#fff; font-family:'JetBrains Mono', monospace;
+  font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em;
+  padding:.6rem 1rem; border:3px solid var(--ink); box-shadow:4px 4px 0 var(--pink);
+  transition:top .15s;
+}
+.skip-link:focus{ top:1rem; }
+:focus-visible{ outline:3px solid var(--violet); outline-offset:2px; }
