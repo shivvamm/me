@@ -32,3 +32,14 @@
   for = "/*.pdf"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# Redirects for renamed project slugs (old URLs leaked client names)
+[[redirects]]
+  from = "/projects/1n20.html"
+  to = "/projects/ai-voice-sales-agent.html"
+  status = 301
+
+[[redirects]]
+  from = "/projects/levett.html"
+  to = "/projects/ai-it-support-automation.html"
+  status = 301
