@@ -27,3 +27,6 @@ dist-ssr
 
 # vscode
 .vscode
+
+# Trae preview/share artifacts
+.trae-html-share-packages/

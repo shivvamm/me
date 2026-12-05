@@ -1,0 +1,13 @@
+{
+  "name": "shivam-pandey-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i src/input.css -o assets/tailwind.css --minify",
+    "watch:css": "tailwindcss -i src/input.css -o assets/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "tailwindcss": "^3.4.17"
+  }
+}

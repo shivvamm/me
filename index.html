@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>document.documentElement.classList.add('js');</script>
 <title>Shivam Pandey — AI Engineer · Agents · RAG · Voice</title>
 <meta name="description" content="AI Engineer building LLM-powered agentic systems, RAG pipelines, and voice-first interfaces in production." />
 <meta name="author" content="Shivam Pandey" />
@@ -16,21 +17,25 @@
 
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
+<meta property="og:site_name" content="Shivam Pandey" />
 <meta property="og:title" content="Shivam Pandey — AI Engineer" />
 <meta property="og:description" content="AI Engineer building LLM-powered agentic systems, RAG pipelines, and voice-first interfaces in production." />
-<meta property="og:image" content="og-image.svg" />
+<meta property="og:image" content="og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Shivam Pandey — AI Engineer · Agents · RAG · Voice" />
 <meta property="og:locale" content="en_US" />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Shivam Pandey — AI Engineer" />
 <meta name="twitter:description" content="Agents · RAG · Voice AI · in production." />
-<meta name="twitter:image" content="og-image.svg" />
+<meta name="twitter:image" content="og-image.png" />
+<meta name="twitter:image:alt" content="Shivam Pandey — AI Engineer · Agents · RAG · Voice" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Archivo+Black&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet" />
-<script src="https://cdn.tailwindcss.com"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 <style>
@@ -78,7 +83,7 @@
     font-family:'Archivo Black'; text-transform:uppercase; font-size:.75rem; letter-spacing:.06em;
   }
   /* Reveal */
-  .reveal{ opacity:0; transform: translateY(40px) rotate(-1deg); }
+  .js .reveal{ opacity:0; transform: translateY(40px) rotate(-1deg); }
   /* Link underline */
   .u-link{ position:relative; display:inline-block; }
   .u-link::after{
@@ -152,6 +157,7 @@
     .marquee, .spin{ animation: none !important; }
   }
 </style>
+<link rel="stylesheet" href="assets/tailwind.css" />
 </head>
 <body class="noise">
 
@@ -804,124 +810,7 @@
 </footer>
 
 <!-- ======================= SCRIPTS ======================= -->
-<script>
-  // Cursor blob (desktop only)
-  const blob = document.getElementById('blob');
-  if (matchMedia('(pointer:fine)').matches) {
-    window.addEventListener('mousemove', (e)=>{
-      blob.style.left = e.clientX + 'px';
-      blob.style.top  = e.clientY + 'px';
-    });
-    document.querySelectorAll('a, button, .project-card, input, textarea').forEach(el=>{
-      el.addEventListener('mouseenter', ()=>{ blob.style.width='60px'; blob.style.height='60px'; blob.style.background='var(--pink)'; });
-      el.addEventListener('mouseleave', ()=>{ blob.style.width='24px'; blob.style.height='24px'; blob.style.background='var(--lime)'; });
-    });
-  } else { blob.style.display = 'none'; }
-
-  // GSAP entrance
-  if (window.gsap) {
-    gsap.registerPlugin(ScrollTrigger);
-    gsap.from('#h1-l1', {y:80, opacity:0, duration:.7, ease:'power3.out'});
-    gsap.from('#h1-l2', {y:80, opacity:0, duration:.7, delay:.1, ease:'power3.out'});
-    gsap.from('#h1-l3', {y:40, opacity:0, duration:.7, delay:.22, ease:'power3.out'});
-
-    gsap.utils.toArray('.reveal').forEach(el=>{
-      gsap.to(el, { opacity:1, y:0, rotate:0, duration:.8, ease:'power3.out',
-        scrollTrigger:{ trigger:el, start:'top 82%' } });
-    });
-
-    gsap.utils.toArray('.project-card').forEach((card, i)=>{
-      gsap.from(card, {
-        y: 60, opacity:0, duration:.7, delay: i*0.06, ease:'power2.out',
-        scrollTrigger:{ trigger:card, start:'top 88%' }
-      });
-    });
-  }
-
-  // Scroll progress bar
-  const prog = document.getElementById('progress');
-  const onScroll = () => {
-    const h = document.documentElement;
-    const p = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-    prog.style.width = p + '%';
-  };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
-  // Animated counters
-  const animateCount = (el) => {
-    const target = parseFloat(el.dataset.to);
-    const suffix = el.dataset.suffix || '';
-    const dur = 1400;
-    const start = performance.now();
-    const from = 0;
-    const tick = (now) => {
-      const t = Math.min(1, (now - start) / dur);
-      const eased = 1 - Math.pow(1 - t, 3);
-      const val = Math.round(from + (target - from) * eased);
-      el.textContent = (target >= 1000 ? val.toLocaleString() : val) + suffix;
-      if (t < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
-  const countIO = new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{
-      if(e.isIntersecting){ animateCount(e.target); countIO.unobserve(e.target); }
-    });
-  }, { threshold: .4 });
-  document.querySelectorAll('.count').forEach(el=>countIO.observe(el));
-
-  // Topic chips
-  document.querySelectorAll('.topic').forEach(b=>{
-    b.addEventListener('click', ()=>{
-      document.querySelectorAll('.topic').forEach(x=>{ x.style.background=''; x.style.color=''; });
-      b.style.background = 'var(--ink)';
-      b.style.color = 'white';
-      document.getElementById('topic-input').value = b.dataset.val;
-    });
-  });
-
-  // Form (Formspree AJAX)
-  async function submitForm(e){
-    e.preventDefault();
-    const f = e.target;
-    const status = document.getElementById('form-status');
-    const btn = f.querySelector('button[type="submit"]');
-    const originalBtnText = btn.textContent;
-
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
-    status.classList.remove('hidden');
-    status.style.color = '';
-    status.textContent = '> Transmitting…';
-
-    try {
-      const res = await fetch(f.action, {
-        method: 'POST',
-        body: new FormData(f),
-        headers: { 'Accept': 'application/json' }
-      });
-      if (res.ok) {
-        status.style.color = 'var(--ink)';
-        status.textContent = '✓ Sent. I\'ll reply within 24h.';
-        f.reset();
-        document.querySelectorAll('.topic').forEach(x=>{ x.style.background=''; x.style.color=''; });
-        document.getElementById('topic-input').value = '';
-      } else {
-        const data = await res.json().catch(()=>({}));
-        status.style.color = '#B91C1C';
-        status.textContent = '✗ ' + (data.errors?.[0]?.message || 'Submission failed. Try again.');
-      }
-    } catch(err) {
-      status.style.color = '#B91C1C';
-      status.textContent = '✗ Network error. Try again.';
-    } finally {
-      btn.disabled = false;
-      btn.textContent = originalBtnText;
-    }
-    return false;
-  }
-</script>
+<script src="assets/main.js"></script>
 
 </body>
 </html>
